@@ -5,18 +5,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rescates Registrados</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <!-- Encabezado -->
-    <header>
+   <header class="encabezado">
         <h1>Control de Rescate y Adopción</h1>
         <p>Listado de animales rescatados</p>
     </header>
 
     <!-- Menú de navegación -->
-    <nav>
+   <nav class="navegacion">
         <ul>
             <li><a href="index.html">Inicio</a></li>
             <li><a href="reportar.html">Reportar rescate</a></li>
@@ -25,14 +26,14 @@
     </nav>
 
     <!-- Contenido principal -->
-    <main>
+   <main class="contenedor-principal">
 
-        <section>
-            <h2>Casos registrados</h2>
-
+        <section class="casos-seccion card">
+    <h2>Casos registrados</h2>
             <article>
 
-                <table>
+                <div class="tabla-responsive">
+    <table>
                     <caption>
                         Listado de rescates registrados en el sistema
                     </caption>
@@ -70,14 +71,72 @@
                     </tbody>
 
                 </table>
-
+</div>
             </article>
         </section>
+
+<section class="ui-kit">
+    <header class="ui-section">
+        <h2>Biblioteca de Componentes UI Kit</h2>
+        <p>
+            Componentes visuales reutilizables
+            para el sistema de Control de Rescate
+            y Adopción Animal.
+        </p>
+    </header>
+
+    <section class="ui-section">
+        <h2>1. Botones</h2>
+        <button class="btn btn-primario" type="button">Registrar rescate</button>
+        <button class="btn btn-secundario" type="button">Ver información</button>
+        <button class="btn btn-peligro" type="button">Eliminar registro</button>
+    </section>
+
+    <section class="ui-section">
+        <h2>2. Formularios</h2>
+        <div class="card">
+            <div class="form-group">
+                <label for="nombreAnimal">Nombre del animal:</label>
+                <input type="text" id="nombreAnimal" class="form-control" placeholder="Ingrese el nombre del animal">
+            </div>
+
+            <div class="form-group">
+                <label for="tipoAnimal">Tipo de animal:</label>
+                <select id="tipoAnimal" class="form-control">
+                    <option value="">Seleccione una opción</option>
+                    <option value="perro">Perro</option>
+                    <option value="gato">Gato</option>
+                    <option value="otro">Otro</option>
+                </select>
+            </div>
+
+            <button class="btn btn-primario" type="button">Guardar información</button>
+        </div>
+    </section>
+
+    <section class="ui-section">
+        <h2>3. Tarjetas de animales</h2>
+        <div class="card">
+            <h3>Max</h3>
+            <p><strong>Tipo:</strong> Perro</p>
+            <p><strong>Edad:</strong> 2 años</p>
+            <p>Max fue rescatado y actualmente busca una familia que le brinde un hogar lleno de cariño.</p>
+            <span class="badge badge-baja">Disponible para adopción</span>
+        </div>
+    </section>
+
+    <section class="ui-section">
+        <h2>4. Alertas y niveles de urgencia</h2>
+        <p><span class="badge badge-alta">Urgencia alta</span></p>
+        <p><span class="badge badge-media">Urgencia media</span></p>
+        <p><span class="badge badge-baja">Urgencia baja</span></p>
+    </section>
+</section>
 
     </main>
 
     <!-- Pie de página -->
-    <footer>
+    <footer class="pie-pagina">
         <p>Control de Rescate y Adopción - Universidad Técnica de Manabí</p>
         <p>Contacto: refugio@ejemplo.com</p>
     </footer>

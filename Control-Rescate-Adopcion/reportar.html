@@ -5,18 +5,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Reportar Rescate</title>
+    <link rel="stylesheet" href="style.css">
+
 </head>
 
 <body>
 
     <!-- Encabezado -->
-    <header>
+    <header class="encabezado">
         <h1>Control de Rescate y Adopción</h1>
         <p>Registro de un nuevo animal rescatado</p>
     </header>
 
     <!-- Menú -->
-    <nav>
+   <nav class="navegacion">
         <ul>
             <li><a href="index.html">Inicio</a></li>
             <li><a href="reportar.html">Reportar rescate</a></li>
@@ -25,15 +27,14 @@
     </nav>
 
     <!-- Contenido principal -->
-    <main>
+   <main class="contenedor-principal">
 
-        <section>
-            <h2>Formulario de registro</h2>
-
-            <form action="#" method="post">
-
+        <section class="formulario-seccion card">
+    <h2>Formulario de registro</h2>
+            <form action="#" method="post" class="formulario-grid">
                 <!-- Campo de texto -->
-                <div>
+                <div class="form-group">
+    <label for="nombre">
                     <label for="nombre">
                         Nombre provisional o título del caso:
                     </label>
@@ -43,7 +44,8 @@
                 <br>
 
                 <!-- Lista desplegable -->
-                <div>
+                <div class="form-group">
+    <label for="nombre">
                     <label for="categoria">Categoría del animal:</label>
 
                     <select id="categoria" name="categoria" required>
@@ -73,7 +75,8 @@
                 <br>
 
                 <!-- Área de descripción -->
-                <div>
+               <div class="form-group">
+    <label for="nombre">
                     <label for="descripcion">
                         Descripción del estado del animal:
                     </label>
@@ -102,7 +105,7 @@
     </main>
 
     <!-- Pie de página -->
-    <footer>
+    <footer class="pie-pagina">
         <p>Control de Rescate y Adopción - Universidad Técnica de Manabí</p>
         <p>Contacto: refugio@ejemplo.com</p>
     </footer>
